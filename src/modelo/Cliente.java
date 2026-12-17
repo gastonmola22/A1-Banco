@@ -44,4 +44,9 @@ public class Cliente {
     public int hashCode() {
         return Objects.hashCode(Dni);
     }
+
+    @Override
+    public String toString() {
+        return nombre + " " + apellido+ "(DNI "+Dni+")";
+    }
 }
