@@ -1,4 +1,4 @@
-package module;
+package modelo;
 
 import java.util.Objects;
 
